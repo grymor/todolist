@@ -3,11 +3,12 @@ import Modal from "react-modal";
 interface ConfirmModalProps {
   isOpen: boolean;
   message: string;
+  confirmText?: string;
   onConfirm: () => void;
   onCancel: () => void;
 }
 
-export default function ConfirmModal({ isOpen, message, onConfirm, onCancel }: ConfirmModalProps) {
+export default function ConfirmModal({ isOpen, confirmText = "Delete", message, onConfirm, onCancel }: ConfirmModalProps) {
   return (
     <Modal
       isOpen={isOpen}
@@ -18,7 +19,7 @@ export default function ConfirmModal({ isOpen, message, onConfirm, onCancel }: C
       <p>{message}</p>
       <div className="buttons">
       <button type="button" onClick={onCancel}>Cancel</button>
-        <button type="button" onClick={onConfirm}>Delete</button>
+        <button type="button" onClick={onConfirm}>{confirmText}</button>
         </div>
     </Modal>
   );

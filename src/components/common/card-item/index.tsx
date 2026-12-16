@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Card } from "../../../types";
-import ConfirmModal from "./confirm-modal";
+import ConfirmModal from "../confirm-modal";
 import "./style.scss";
 
 type CardItemProps = {

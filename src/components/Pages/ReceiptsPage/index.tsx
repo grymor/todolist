@@ -1,9 +1,9 @@
 import { useReceipts } from "../../../context/ReceiptsContext";
-import ReceiptForm from "../../common/receipt-form";
+import CardModalReceipts from "../../common/modal-receipt";
 import ReceiptTable from "../../common/receipt-table";
 
 export default function ReceiptsPage() {
-  const { receipts } = useReceipts();
+  const { receipts, openModalReceipt } = useReceipts();
 
   return (
     <div className="table-panel">
@@ -12,11 +12,16 @@ export default function ReceiptsPage() {
         <span className="table-panel__badge">{receipts.length} receipts</span>
       </header>
 
-      <ReceiptForm />
+      
+            <button className="btn btn-primary btn-new-card" onClick={openModalReceipt}>
+        New Receipt
+      </button>
+
 
       <div className="table-panel__scroll">
         <ReceiptTable />
       </div>
+      <CardModalReceipts />
     </div>
   );
 }

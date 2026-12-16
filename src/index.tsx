@@ -8,6 +8,7 @@ import { CardsProvider } from './context/CardsContext';
 import { BrowserRouter } from 'react-router-dom';
 import { UsersProvider } from './context/UsersContext';
 import { ReceiptsProvider } from './context/ReceiptsContext';
+import { AuthProvider } from './context/AuthContext';
 
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
@@ -15,13 +16,15 @@ const root = ReactDOM.createRoot(
 root.render(
   <React.StrictMode>
     <BrowserRouter>
+      <AuthProvider>
       <CardsProvider>
         <UsersProvider>
           <ReceiptsProvider>
             <App />
             </ReceiptsProvider>
           </UsersProvider>
-      </CardsProvider>
+        </CardsProvider>
+        </AuthProvider>
       </BrowserRouter>
   </React.StrictMode>
 );

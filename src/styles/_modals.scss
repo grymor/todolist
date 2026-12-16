@@ -1,4 +1,4 @@
-@use "../../../styles/variables" as *;
+@use "variables" as *;
 
 .modal-overlay {
   position: fixed;
@@ -23,7 +23,8 @@
   color: $text;
   outline: none;
 
-  input[type="text"] {
+  input[type="text"],
+  input[type="email"] {
     box-sizing: border-box;
     min-width: 0;
     padding: 8px 14px;
@@ -43,7 +44,6 @@
     }
   }
 
-  // назва картки: по центру, на всю ширину
   .modal-title-input {
     width: 100%;
     padding: 10px 16px;

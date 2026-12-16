@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { useCards } from "../../../../context/CardsContext";
 import type { Task } from "../../../../types";
-import TaskForm from '../task-form'
-import TaskItem from '../task-item'
+import TaskForm from '../task-add'
+import TaskItem from '../task-edit'
 
 
 

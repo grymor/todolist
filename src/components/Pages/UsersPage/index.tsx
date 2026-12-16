@@ -1,9 +1,10 @@
 import { useUsers } from "../../../context/UsersContext";
-import UsersForm from "../../common/users-form";
+import CardModalUsers from "../../common/modal-users";
 import UsersTable from "../../common/users-table";
 
 export default function SubscribePage() {
-  const { users } = useUsers();
+  const { users , openModalUser } = useUsers();
+
   return (
     <div className="table-panel">
       <header className="table-panel__header">
@@ -11,11 +12,19 @@ export default function SubscribePage() {
         <span className="table-panel__badge">{users.length} users</span>
       </header>
 
-      <UsersForm />
+            <button className="btn btn-primary btn-new-card" onClick={openModalUser}>
+        New Card
+      </button>
+
+      
 
       <div className="table-panel__scroll">
-        <UsersTable />
+
+          <UsersTable />
+
       </div>
+
+      <CardModalUsers />
     </div>
   );
 }

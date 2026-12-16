@@ -14,6 +14,7 @@ import {
 import { SortableContext, rectSortingStrategy } from "@dnd-kit/sortable";
 
 import { useCards } from "../../../context/CardsContext";
+import Logout from "../../common/logout";
 
 export default function Home() {
   const { openModal, openEdit, cards, toggleTask, recordedCards, deleteCard } =
@@ -31,11 +32,14 @@ export default function Home() {
 
   return (
     <div className="home">
+      <Logout />
       <h1 className="card-title">To-Do List</h1>
 
       <button className="btn btn-primary btn-new-card" onClick={openModal}>
         New Card
       </button>
+
+      
 
       <CardModal />
 

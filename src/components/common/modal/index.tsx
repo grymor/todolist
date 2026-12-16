@@ -1,5 +1,4 @@
 import Modal from "react-modal";
-import "./style.scss";
 import { useCards } from "../../../context/CardsContext";
 import CardForm from "./card-form";
 

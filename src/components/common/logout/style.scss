@@ -1,0 +1,12 @@
+@use "../../../styles/variables" as *;
+
+.logout {
+  position: relative;   // щоб absolute рахувався від цього блоку
+}
+
+.logout-btn {
+  position: fixed;
+  top: 16px;
+  right: 24px;
+  z-index: 10;
+}
